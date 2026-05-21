@@ -1,0 +1,76 @@
+/* ==========================================
+   DISEÑO CINEMATOGRÁFICO
+   ========================================== */
+body {
+    background-color: #0b0f19;
+    color: #f8fafc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Fondo oscuro especial para Navbar y Footer */
+.bg-cinema {
+    background-color: #020617 !important;
+}
+
+/* Jumbotron/Hero principal */
+.hero-cinema {
+    background: linear-gradient(135deg, #1e1b4b 0%, #450a0a 100%); /* Degradado indigo a rojo vino */
+    border: 1px solid #dc2626;
+    box-shadow: 0 4px 30px rgba(220, 38, 38, 0.15);
+}
+
+/* Caja de panel de control o intro */
+.cinema-info-box {
+    background: #111827;
+    border-left: 5px solid #eab308; /* Borde dorado premium */
+}
+
+/* Tarjetas de películas */
+.movie-card {
+    background: #111827;
+    border: 1px solid #1f2937;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.movie-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    border-color: #dc2626; /* Brillo rojo */
+    box-shadow: 0 12px 24px rgba(220, 38, 38, 0.2) !important;
+}
+
+/* Badges / Etiquetas de Disponibilidad */
+.badge-available { background-color: #10b981; color: white; }
+.badge-rented { background-color: #ef4444; color: white; }
+
+/* Botones Personalizados */
+.btn-cinema-danger {
+    background-color: #dc2626;
+    color: white;
+    border: none;
+}
+.btn-cinema-danger:hover {
+    background-color: #b91c1c;
+    color: white;
+}
+
+.btn-cinema-dark {
+    background-color: #374151;
+    color: white;
+    border: none;
+}
+.btn-cinema-dark:hover {
+    background-color: #1f2937;
+    color: white;
+}
+
+/* Inputs / Campos de Formulario */
+.cinema-input {
+    background-color: #070a13;
+    border: 1px solid #374151;
+    color: white !important;
+}
+.cinema-input:focus {
+    background-color: #070a13;
+    border-color: #eab308;
+    box-shadow: 0 0 0 3px rgba(234, 179, 8, 0.2);
+}
